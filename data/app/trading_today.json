@@ -1,149 +1,129 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "weak_market": false,
  "new": [
   {
    "symbol": "CUPID",
    "sector": "Fast Moving Consumer Goods",
-   "ref_close": 419.95,
-   "stop": 384.9,
+   "ref_close": 431.55,
+   "stop": 395.41,
    "target_2r": null,
-   "qty": 28,
-   "risk_inr": 981
+   "qty": 27,
+   "risk_inr": 976
   },
   {
-   "symbol": "SANSERA",
-   "sector": "Automobile and Auto Components",
-   "ref_close": 4871.1,
-   "stop": 4469.07,
-   "target_2r": null,
-   "qty": 2,
-   "risk_inr": 804
-  },
-  {
-   "symbol": "GLAND",
-   "sector": "Healthcare",
-   "ref_close": 3468.8,
-   "stop": 3263.67,
-   "target_2r": null,
-   "qty": 4,
-   "risk_inr": 821
-  },
-  {
-   "symbol": "FEDERALBNK",
+   "symbol": "ANANDRATHI",
    "sector": "Financial Services",
-   "ref_close": 377.6,
-   "stop": 357.31,
+   "ref_close": 2442.0,
+   "stop": 2375.29,
    "target_2r": null,
-   "qty": 49,
-   "risk_inr": 994
+   "qty": 14,
+   "risk_inr": 934
   },
   {
-   "symbol": "ANTHEM",
+   "symbol": "WOCKPHARMA",
    "sector": "Healthcare",
-   "ref_close": 1020.65,
-   "stop": 961.13,
+   "ref_close": 2445.2,
+   "stop": 2257.94,
    "target_2r": null,
-   "qty": 16,
-   "risk_inr": 952
+   "qty": 5,
+   "risk_inr": 936
   },
   {
-   "symbol": "TORNTPHARM",
-   "sector": "Healthcare",
-   "ref_close": 5176.6,
-   "stop": 4966.04,
+   "symbol": "SHYAMMETL",
+   "sector": "Capital Goods",
+   "ref_close": 1390.2,
+   "stop": 1297.74,
    "target_2r": null,
-   "qty": 4,
-   "risk_inr": 842
+   "qty": 10,
+   "risk_inr": 925
+  },
+  {
+   "symbol": "HEGAM",
+   "sector": "Capital Goods",
+   "ref_close": 331.8,
+   "stop": 295.72,
+   "target_2r": null,
+   "qty": 27,
+   "risk_inr": 974
+  },
+  {
+   "symbol": "IGIL",
+   "sector": "Services",
+   "ref_close": 470.95,
+   "stop": 428.49,
+   "target_2r": null,
+   "qty": 23,
+   "risk_inr": 977
   }
  ],
  "skipped": [
   [
    "BOSCHLTD",
    "position too small"
-  ],
-  [
-   "TVSMOTOR",
-   "6 positions open"
   ]
  ],
  "actions": [],
  "watchlist": [
   {
-   "symbol": "CPPLUS",
-   "trigger": 4440.3
+   "symbol": "ATHERENERG",
+   "trigger": 2002.8
   },
   {
-   "symbol": "RUBICON",
-   "trigger": 1869.3
+   "symbol": "LAURUSLABS",
+   "trigger": 2573.7
   },
   {
-   "symbol": "AETHER",
-   "trigger": 1799.8
+   "symbol": "MCX",
+   "trigger": 4100.7
   },
   {
-   "symbol": "SONACOMS",
-   "trigger": 926.0
+   "symbol": "INOXINDIA",
+   "trigger": 2295.8
   },
   {
    "symbol": "LENSKART",
    "trigger": 744.35
   },
   {
+   "symbol": "WELSPUNLIV",
+   "trigger": 286.78
+  },
+  {
    "symbol": "HONASA",
    "trigger": 539.75
   },
   {
-   "symbol": "WOCKPHARMA",
-   "trigger": 2329.7
-  },
-  {
-   "symbol": "NAVINFLUOR",
-   "trigger": 10456.5
-  },
-  {
-   "symbol": "PTCIL",
-   "trigger": 25715.0
+   "symbol": "DIVISLAB",
+   "trigger": 12158.5
   },
   {
    "symbol": "EMCURE",
    "trigger": 2361.7
   },
   {
-   "symbol": "MAHABANK",
-   "trigger": 99.45
+   "symbol": "AUROPHARMA",
+   "trigger": 1858.0
   },
   {
-   "symbol": "SHYAMMETL",
-   "trigger": 1332.3
+   "symbol": "ENGINERSIN",
+   "trigger": 314.08
   },
   {
    "symbol": "NYKAA",
    "trigger": 365.2
   },
   {
-   "symbol": "LALPATHLAB",
-   "trigger": 2040.5
-  },
-  {
    "symbol": "UNIONBANK",
    "trigger": 218.85
   },
   {
-   "symbol": "PPLPHARMA",
-   "trigger": 246.37
+   "symbol": "TORNTPHARM",
+   "trigger": 5176.6
   },
   {
-   "symbol": "GLENMARK",
-   "trigger": 2834.9
-  },
-  {
-   "symbol": "FLUOROCHEM",
-   "trigger": 4978.6
-  },
-  {
-   "symbol": "GROWW",
-   "trigger": 227.53
+   "symbol": "TECHM",
+   "trigger": 950.5
   }
  ],
  "stops": {},
