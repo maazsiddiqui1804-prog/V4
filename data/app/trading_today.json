@@ -1,36 +1,13 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "weak_market": false,
- "new": [
-  {
-   "symbol": "AETHER",
-   "sector": "Chemicals",
-   "ref_close": 1917.6,
-   "stop": 1771.1,
-   "target_2r": null,
-   "qty": 6,
-   "risk_inr": 879
-  },
-  {
-   "symbol": "HEGAM",
-   "sector": "Capital Goods",
-   "ref_close": 376.9,
-   "stop": 333.84,
-   "target_2r": null,
-   "qty": 23,
-   "risk_inr": 990
-  },
-  {
-   "symbol": "IGIL",
-   "sector": "Services",
-   "ref_close": 493.75,
-   "stop": 448.91,
-   "target_2r": null,
-   "qty": 22,
-   "risk_inr": 986
-  }
+ "new": [],
+ "skipped": [
+  [
+   "PTCIL",
+   "position too small"
+  ]
  ],
- "skipped": [],
  "actions": [],
  "watchlist": [
   {
@@ -42,96 +19,84 @@
    "trigger": 2002.8
   },
   {
+   "symbol": "RUBICON",
+   "trigger": 1971.9
+  },
+  {
    "symbol": "LAURUSLABS",
    "trigger": 2573.7
   },
   {
-   "symbol": "SONACOMS",
-   "trigger": 942.5
-  },
-  {
-   "symbol": "SAILIFE",
-   "trigger": 1928.8
+   "symbol": "CPPLUS",
+   "trigger": 4440.3
   },
   {
    "symbol": "GLAND",
    "trigger": 3506.8
   },
   {
+   "symbol": "MCX",
+   "trigger": 4100.7
+  },
+  {
    "symbol": "ANANDRATHI",
    "trigger": 2442.0
   },
   {
-   "symbol": "HONASA",
-   "trigger": 539.75
-  },
-  {
-   "symbol": "CRAFTSMAN",
-   "trigger": 12210.0
-  },
-  {
-   "symbol": "GESHIP",
-   "trigger": 1701.3
-  },
-  {
-   "symbol": "WOCKPHARMA",
-   "trigger": 2445.2
-  },
-  {
-   "symbol": "MAHABANK",
-   "trigger": 99.72
-  },
-  {
-   "symbol": "SHYAMMETL",
-   "trigger": 1390.2
-  },
-  {
-   "symbol": "AUROPHARMA",
-   "trigger": 1858.0
-  },
-  {
-   "symbol": "PVRINOX",
-   "trigger": 1714.4
-  },
-  {
-   "symbol": "ANTHEM",
-   "trigger": 1037.1
+   "symbol": "INOXINDIA",
+   "trigger": 2295.8
   },
   {
    "symbol": "ENGINERSIN",
    "trigger": 314.08
   },
   {
+   "symbol": "WOCKPHARMA",
+   "trigger": 2445.2
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "trigger": 1390.2
+  },
+  {
+   "symbol": "PVRINOX",
+   "trigger": 1714.4
+  },
+  {
+   "symbol": "NAVINFLUOR",
+   "trigger": 10910.0
+  },
+  {
+   "symbol": "VIJAYA",
+   "trigger": 1627.7
+  },
+  {
+   "symbol": "GRAPHITE",
+   "trigger": 851.2
+  },
+  {
+   "symbol": "MAHABANK",
+   "trigger": 99.72
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "trigger": 53810.0
+  },
+  {
+   "symbol": "ANTHEM",
+   "trigger": 1037.1
+  },
+  {
    "symbol": "NYKAA",
    "trigger": 365.2
-  },
-  {
-   "symbol": "PPLPHARMA",
-   "trigger": 249.42
-  },
-  {
-   "symbol": "GROWW",
-   "trigger": 227.53
-  },
-  {
-   "symbol": "FLUOROCHEM",
-   "trigger": 4978.6
-  },
-  {
-   "symbol": "TORNTPHARM",
-   "trigger": 5176.6
   },
   {
    "symbol": "ADANIPORTS",
    "trigger": 1942.7
   },
   {
-   "symbol": "GLENMARK",
-   "trigger": 2915.0
-  },
-  {
-   "symbol": "RKFORGE",
-   "trigger": 809.3
+   "symbol": "TORNTPHARM",
+   "trigger": 5176.6
   }
  ],
  "stops": {},
