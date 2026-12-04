@@ -1,102 +1,92 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "weak_market": false,
- "new": [],
- "skipped": [
-  [
-   "PTCIL",
-   "position too small"
-  ]
+ "new": [
+  {
+   "symbol": "INOXINDIA",
+   "sector": "Capital Goods",
+   "ref_close": 2310.2,
+   "stop": 2112.89,
+   "target_2r": null,
+   "qty": 5,
+   "risk_inr": 987
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "sector": "Chemicals",
+   "ref_close": 5180.3,
+   "stop": 4834.91,
+   "target_2r": null,
+   "qty": 2,
+   "risk_inr": 691
+  }
  ],
+ "skipped": [],
  "actions": [],
  "watchlist": [
-  {
-   "symbol": "CUPID",
-   "trigger": 431.55
-  },
   {
    "symbol": "ATHERENERG",
    "trigger": 2002.8
   },
   {
-   "symbol": "RUBICON",
-   "trigger": 1971.9
+   "symbol": "ACUTAAS",
+   "trigger": 4190.0
   },
   {
-   "symbol": "LAURUSLABS",
-   "trigger": 2573.7
+   "symbol": "WELSPUNLIV",
+   "trigger": 291.05
   },
   {
-   "symbol": "CPPLUS",
-   "trigger": 4440.3
+   "symbol": "SONACOMS",
+   "trigger": 969.0
   },
   {
    "symbol": "GLAND",
    "trigger": 3506.8
   },
   {
-   "symbol": "MCX",
-   "trigger": 4100.7
-  },
-  {
    "symbol": "ANANDRATHI",
    "trigger": 2442.0
   },
   {
-   "symbol": "INOXINDIA",
-   "trigger": 2295.8
-  },
-  {
-   "symbol": "ENGINERSIN",
-   "trigger": 314.08
-  },
-  {
-   "symbol": "WOCKPHARMA",
-   "trigger": 2445.2
-  },
-  {
-   "symbol": "SHYAMMETL",
-   "trigger": 1390.2
-  },
-  {
-   "symbol": "PVRINOX",
-   "trigger": 1714.4
+   "symbol": "CRAFTSMAN",
+   "trigger": 12368.0
   },
   {
    "symbol": "NAVINFLUOR",
    "trigger": 10910.0
   },
   {
-   "symbol": "VIJAYA",
-   "trigger": 1627.7
+   "symbol": "WOCKPHARMA",
+   "trigger": 2445.2
   },
   {
-   "symbol": "GRAPHITE",
-   "trigger": 851.2
+   "symbol": "GESHIP",
+   "trigger": 1701.3
   },
   {
-   "symbol": "MAHABANK",
-   "trigger": 99.72
-  },
-  {
-   "symbol": "BOSCHLTD",
-   "trigger": 53810.0
-  },
-  {
-   "symbol": "ANTHEM",
-   "trigger": 1037.1
+   "symbol": "PVRINOX",
+   "trigger": 1714.4
   },
   {
    "symbol": "NYKAA",
    "trigger": 365.2
   },
   {
-   "symbol": "ADANIPORTS",
-   "trigger": 1942.7
+   "symbol": "RKFORGE",
+   "trigger": 817.75
   },
   {
-   "symbol": "TORNTPHARM",
-   "trigger": 5176.6
+   "symbol": "LALPATHLAB",
+   "trigger": 2040.5
+  },
+  {
+   "symbol": "PPLPHARMA",
+   "trigger": 252.55
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "trigger": 1942.7
   }
  ],
  "stops": {},
