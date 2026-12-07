@@ -1,88 +1,119 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "weak_market": false,
  "new": [
   {
-   "symbol": "INOXINDIA",
-   "sector": "Capital Goods",
-   "ref_close": 2310.2,
-   "stop": 2112.89,
+   "symbol": "LAURUSLABS",
+   "sector": "Healthcare",
+   "ref_close": 2752.0,
+   "stop": 2580.66,
    "target_2r": null,
    "qty": 5,
-   "risk_inr": 987
+   "risk_inr": 857
+  },
+  {
+   "symbol": "ACUTAAS",
+   "sector": "Healthcare",
+   "ref_close": 4337.0,
+   "stop": 4076.07,
+   "target_2r": null,
+   "qty": 3,
+   "risk_inr": 783
+  },
+  {
+   "symbol": "WOCKPHARMA",
+   "sector": "Healthcare",
+   "ref_close": 2502.1,
+   "stop": 2291.8,
+   "target_2r": null,
+   "qty": 4,
+   "risk_inr": 841
   },
   {
    "symbol": "FLUOROCHEM",
    "sector": "Chemicals",
-   "ref_close": 5180.3,
-   "stop": 4834.91,
+   "ref_close": 5397.4,
+   "stop": 5045.3,
    "target_2r": null,
    "qty": 2,
-   "risk_inr": 691
+   "risk_inr": 704
   }
  ],
- "skipped": [],
+ "skipped": [
+  [
+   "ANTHEM",
+   "3 already in Healthcare"
+  ],
+  [
+   "BOSCHLTD",
+   "position too small"
+  ]
+ ],
  "actions": [],
  "watchlist": [
   {
-   "symbol": "ATHERENERG",
-   "trigger": 2002.8
-  },
-  {
-   "symbol": "ACUTAAS",
-   "trigger": 4190.0
+   "symbol": "RUBICON",
+   "trigger": 1980.2
   },
   {
    "symbol": "WELSPUNLIV",
    "trigger": 291.05
   },
   {
-   "symbol": "SONACOMS",
-   "trigger": 969.0
-  },
-  {
    "symbol": "GLAND",
    "trigger": 3506.8
+  },
+  {
+   "symbol": "AETHER",
+   "trigger": 1934.6
   },
   {
    "symbol": "ANANDRATHI",
    "trigger": 2442.0
   },
   {
-   "symbol": "CRAFTSMAN",
-   "trigger": 12368.0
+   "symbol": "MCX",
+   "trigger": 4112.3
   },
   {
-   "symbol": "NAVINFLUOR",
-   "trigger": 10910.0
+   "symbol": "HONASA",
+   "trigger": 554.7
   },
   {
-   "symbol": "WOCKPHARMA",
-   "trigger": 2445.2
+   "symbol": "HEGAM",
+   "trigger": 376.9
   },
   {
-   "symbol": "GESHIP",
-   "trigger": 1701.3
+   "symbol": "SHYAMMETL",
+   "trigger": 1390.2
   },
   {
    "symbol": "PVRINOX",
    "trigger": 1714.4
   },
   {
-   "symbol": "NYKAA",
-   "trigger": 365.2
+   "symbol": "BBOX",
+   "trigger": 1076.74
   },
   {
-   "symbol": "RKFORGE",
-   "trigger": 817.75
+   "symbol": "MAHABANK",
+   "trigger": 99.99
+  },
+  {
+   "symbol": "NYKAA",
+   "trigger": 365.2
   },
   {
    "symbol": "LALPATHLAB",
    "trigger": 2040.5
   },
   {
-   "symbol": "PPLPHARMA",
-   "trigger": 252.55
+   "symbol": "GROWW",
+   "trigger": 241.09
+  },
+  {
+   "symbol": "GLENMARK",
+   "trigger": 3015.6
   },
   {
    "symbol": "ADANIPORTS",
