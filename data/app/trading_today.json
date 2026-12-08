@@ -1,87 +1,90 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "weak_market": false,
  "new": [
   {
-   "symbol": "LAURUSLABS",
-   "sector": "Healthcare",
-   "ref_close": 2752.0,
-   "stop": 2580.66,
-   "target_2r": null,
-   "qty": 5,
-   "risk_inr": 857
-  },
-  {
-   "symbol": "ACUTAAS",
-   "sector": "Healthcare",
-   "ref_close": 4337.0,
-   "stop": 4076.07,
+   "symbol": "CPPLUS",
+   "sector": "Capital Goods",
+   "ref_close": 4524.6,
+   "stop": 4245.66,
    "target_2r": null,
    "qty": 3,
-   "risk_inr": 783
+   "risk_inr": 837
   },
   {
-   "symbol": "WOCKPHARMA",
-   "sector": "Healthcare",
-   "ref_close": 2502.1,
-   "stop": 2291.8,
+   "symbol": "ATHERENERG",
+   "sector": "Automobile and Auto Components",
+   "ref_close": 2032.9,
+   "stop": 1901.51,
    "target_2r": null,
-   "qty": 4,
-   "risk_inr": 841
+   "qty": 7,
+   "risk_inr": 920
+  },
+  {
+   "symbol": "AETHER",
+   "sector": "Chemicals",
+   "ref_close": 1974.7,
+   "stop": 1813.99,
+   "target_2r": null,
+   "qty": 6,
+   "risk_inr": 964
   },
   {
    "symbol": "FLUOROCHEM",
    "sector": "Chemicals",
-   "ref_close": 5397.4,
-   "stop": 5045.3,
+   "ref_close": 5411.1,
+   "stop": 5032.54,
    "target_2r": null,
    "qty": 2,
-   "risk_inr": 704
+   "risk_inr": 757
   }
  ],
- "skipped": [
-  [
-   "ANTHEM",
-   "3 already in Healthcare"
-  ],
-  [
-   "BOSCHLTD",
-   "position too small"
-  ]
- ],
+ "skipped": [],
  "actions": [],
  "watchlist": [
+  {
+   "symbol": "CUPID",
+   "trigger": 453.75
+  },
   {
    "symbol": "RUBICON",
    "trigger": 1980.2
   },
   {
-   "symbol": "WELSPUNLIV",
-   "trigger": 291.05
+   "symbol": "LAURUSLABS",
+   "trigger": 2752.0
+  },
+  {
+   "symbol": "ACUTAAS",
+   "trigger": 4337.0
+  },
+  {
+   "symbol": "SONACOMS",
+   "trigger": 979.0
   },
   {
    "symbol": "GLAND",
    "trigger": 3506.8
   },
   {
-   "symbol": "AETHER",
-   "trigger": 1934.6
-  },
-  {
-   "symbol": "ANANDRATHI",
-   "trigger": 2442.0
-  },
-  {
-   "symbol": "MCX",
-   "trigger": 4112.3
+   "symbol": "WELSPUNLIV",
+   "trigger": 291.05
   },
   {
    "symbol": "HONASA",
    "trigger": 554.7
   },
   {
+   "symbol": "BBOX",
+   "trigger": 1076.74
+  },
+  {
    "symbol": "HEGAM",
    "trigger": 376.9
+  },
+  {
+   "symbol": "DIVISLAB",
+   "trigger": 12875.0
   },
   {
    "symbol": "SHYAMMETL",
@@ -92,32 +95,40 @@
    "trigger": 1714.4
   },
   {
-   "symbol": "BBOX",
-   "trigger": 1076.74
+   "symbol": "AUROPHARMA",
+   "trigger": 1915.0
   },
   {
-   "symbol": "MAHABANK",
-   "trigger": 99.99
-  },
-  {
-   "symbol": "NYKAA",
-   "trigger": 365.2
-  },
-  {
-   "symbol": "LALPATHLAB",
-   "trigger": 2040.5
+   "symbol": "RADICO",
+   "trigger": 4808.6
   },
   {
    "symbol": "GROWW",
    "trigger": 241.09
   },
   {
+   "symbol": "DATAPATTNS",
+   "trigger": 4932.3
+  },
+  {
+   "symbol": "RKFORGE",
+   "trigger": 820.25
+  },
+  {
+   "symbol": "ABB",
+   "trigger": 7710.0
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "trigger": 2040.5
+  },
+  {
    "symbol": "GLENMARK",
    "trigger": 3015.6
   },
   {
-   "symbol": "ADANIPORTS",
-   "trigger": 1942.7
+   "symbol": "PPLPHARMA",
+   "trigger": 255.08
   }
  ],
  "stops": {},
