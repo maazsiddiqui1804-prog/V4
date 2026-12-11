@@ -1,169 +1,115 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-11",
  "weak_market": false,
  "new": [
   {
-   "symbol": "CUPID",
-   "sector": "Fast Moving Consumer Goods",
-   "ref_close": 469.5,
-   "stop": 434.64,
-   "target_2r": null,
-   "qty": 28,
-   "risk_inr": 976
-  },
-  {
-   "symbol": "SANSERA",
+   "symbol": "CRAFTSMAN",
    "sector": "Automobile and Auto Components",
-   "ref_close": 5391.8,
-   "stop": 5033.1,
-   "target_2r": null,
-   "qty": 2,
-   "risk_inr": 717
-  },
-  {
-   "symbol": "NAVINFLUOR",
-   "sector": "Chemicals",
-   "ref_close": 11508.0,
-   "stop": 10844.86,
+   "ref_close": 13372.0,
+   "stop": 12460.14,
    "target_2r": null,
    "qty": 1,
-   "risk_inr": 663
-  },
-  {
-   "symbol": "MAHABANK",
-   "sector": "Financial Services",
-   "ref_close": 105.7,
-   "stop": 98.12,
-   "target_2r": null,
-   "qty": 131,
-   "risk_inr": 993
-  },
-  {
-   "symbol": "ENGINERSIN",
-   "sector": "Construction",
-   "ref_close": 318.15,
-   "stop": 294.76,
-   "target_2r": null,
-   "qty": 42,
-   "risk_inr": 983
-  },
-  {
-   "symbol": "BBOX",
-   "sector": "Information Technology",
-   "ref_close": 1117.45,
-   "stop": 999.81,
-   "target_2r": null,
-   "qty": 8,
-   "risk_inr": 941
+   "risk_inr": 912
   }
  ],
- "skipped": [
-  [
-   "FLUOROCHEM",
-   "6 positions open"
-  ],
-  [
-   "NYKAA",
-   "6 positions open"
-  ],
-  [
-   "LALPATHLAB",
-   "6 positions open"
-  ]
- ],
+ "skipped": [],
  "actions": [],
  "watchlist": [
   {
-   "symbol": "ATHERENERG",
-   "trigger": 2032.9
+   "symbol": "CUPID",
+   "trigger": 470.1
   },
   {
-   "symbol": "RUBICON",
-   "trigger": 1980.2
+   "symbol": "ATHERENERG",
+   "trigger": 2035.0
   },
   {
    "symbol": "LAURUSLABS",
    "trigger": 2752.0
   },
   {
-   "symbol": "SAILIFE",
-   "trigger": 2007.7
+   "symbol": "ACUTAAS",
+   "trigger": 4350.0
   },
   {
-   "symbol": "GLAND",
-   "trigger": 3506.8
+   "symbol": "SONACOMS",
+   "trigger": 983.8
   },
   {
    "symbol": "AETHER",
    "trigger": 1974.7
   },
   {
-   "symbol": "HONASA",
-   "trigger": 554.7
+   "symbol": "WELSPUNLIV",
+   "trigger": 291.9
+  },
+  {
+   "symbol": "MCX",
+   "trigger": 4146.9
   },
   {
    "symbol": "DIVISLAB",
    "trigger": 12875.0
   },
   {
+   "symbol": "INOXINDIA",
+   "trigger": 2370.0
+  },
+  {
+   "symbol": "ANANDRATHI",
+   "trigger": 2449.5
+  },
+  {
+   "symbol": "MAHABANK",
+   "trigger": 105.7
+  },
+  {
    "symbol": "SHYAMMETL",
    "trigger": 1390.2
   },
   {
-   "symbol": "HEGAM",
-   "trigger": 376.9
-  },
-  {
-   "symbol": "CRAFTSMAN",
-   "trigger": 12559.0
-  },
-  {
-   "symbol": "VIJAYA",
-   "trigger": 1639.5
+   "symbol": "NAVINFLUOR",
+   "trigger": 11508.0
   },
   {
    "symbol": "AUROPHARMA",
    "trigger": 1915.0
   },
   {
-   "symbol": "PVRINOX",
-   "trigger": 1714.4
+   "symbol": "VIJAYA",
+   "trigger": 1639.5
   },
   {
    "symbol": "GROWW",
    "trigger": 241.09
   },
   {
-   "symbol": "MOTHERSON",
-   "trigger": 172.93
+   "symbol": "BOSCHLTD",
+   "trigger": 56900.0
   },
   {
-   "symbol": "GRAPHITE",
-   "trigger": 851.2
+   "symbol": "NYKAA",
+   "trigger": 381.4
   },
   {
-   "symbol": "RKFORGE",
-   "trigger": 820.25
+   "symbol": "GLENMARK",
+   "trigger": 3058.0
   },
   {
-   "symbol": "TORNTPHARM",
-   "trigger": 5176.6
+   "symbol": "LALPATHLAB",
+   "trigger": 2045.9
   },
   {
-   "symbol": "ZYDUSLIFE",
-   "trigger": 1245.5
-  },
-  {
-   "symbol": "ADANIPORTS",
-   "trigger": 1942.7
-  },
-  {
-   "symbol": "IGIL",
-   "trigger": 500.15
+   "symbol": "PPLPHARMA",
+   "trigger": 257.88
   },
   {
    "symbol": "MARICO",
    "trigger": 943.0
+  },
+  {
+   "symbol": "ANGELONE",
+   "trigger": 393.5
   }
  ],
  "stops": {},
