@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-11T06:09+00:00",
+ "updated": "2026-12-12T06:09+00:00",
  "jobs": [
   {
    "job": "Benchmark NAVs",
-   "last_run": "2026-12-09 18:29",
+   "last_run": "2026-12-11 08:32",
    "result": "success"
   },
   {
    "job": "Daily app refresh",
-   "last_run": "2026-12-11 06:08",
+   "last_run": "2026-12-12 06:08",
    "result": "in_progress"
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "job": "Red flags",
-   "last_run": "2026-12-10 11:19",
+   "last_run": "2026-12-12 02:54",
    "result": "success"
   },
   {

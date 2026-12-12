@@ -6,10 +6,10 @@
    "symbol": "CRAFTSMAN",
    "sector": "Automobile and Auto Components",
    "ref_close": 13372.0,
-   "stop": 12460.14,
+   "stop": 12483.71,
    "target_2r": null,
    "qty": 1,
-   "risk_inr": 912
+   "risk_inr": 888
   }
  ],
  "skipped": [],
@@ -56,6 +56,14 @@
    "trigger": 2370.0
   },
   {
+   "symbol": "NAVINFLUOR",
+   "trigger": 11508.0
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "trigger": 1390.2
+  },
+  {
    "symbol": "ANANDRATHI",
    "trigger": 2449.5
   },
@@ -64,24 +72,16 @@
    "trigger": 105.7
   },
   {
-   "symbol": "SHYAMMETL",
-   "trigger": 1390.2
-  },
-  {
-   "symbol": "NAVINFLUOR",
-   "trigger": 11508.0
-  },
-  {
    "symbol": "AUROPHARMA",
    "trigger": 1915.0
   },
   {
-   "symbol": "VIJAYA",
-   "trigger": 1639.5
-  },
-  {
    "symbol": "GROWW",
    "trigger": 241.09
+  },
+  {
+   "symbol": "VIJAYA",
+   "trigger": 1639.5
   },
   {
    "symbol": "BOSCHLTD",
@@ -92,12 +92,12 @@
    "trigger": 381.4
   },
   {
-   "symbol": "GLENMARK",
-   "trigger": 3058.0
-  },
-  {
    "symbol": "LALPATHLAB",
    "trigger": 2045.9
+  },
+  {
+   "symbol": "GLENMARK",
+   "trigger": 3058.0
   },
   {
    "symbol": "PPLPHARMA",
