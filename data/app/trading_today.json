@@ -1,115 +1,115 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-15",
  "weak_market": false,
  "new": [
   {
-   "symbol": "CRAFTSMAN",
+   "symbol": "SANSERA",
    "sector": "Automobile and Auto Components",
-   "ref_close": 13372.0,
-   "stop": 12483.71,
+   "ref_close": 5413.1,
+   "stop": 5071.53,
    "target_2r": null,
-   "qty": 1,
-   "risk_inr": 888
+   "qty": 2,
+   "risk_inr": 683
+  },
+  {
+   "symbol": "SONACOMS",
+   "sector": "Automobile and Auto Components",
+   "ref_close": 999.0,
+   "stop": 941.25,
+   "target_2r": null,
+   "qty": 17,
+   "risk_inr": 982
+  },
+  {
+   "symbol": "RKFORGE",
+   "sector": "Automobile and Auto Components",
+   "ref_close": 913.7,
+   "stop": 854.05,
+   "target_2r": null,
+   "qty": 16,
+   "risk_inr": 954
+  },
+  {
+   "symbol": "PPLPHARMA",
+   "sector": "Healthcare",
+   "ref_close": 272.76,
+   "stop": 255.45,
+   "target_2r": null,
+   "qty": 57,
+   "risk_inr": 987
+  },
+  {
+   "symbol": "GLENMARK",
+   "sector": "Healthcare",
+   "ref_close": 3083.1,
+   "stop": 2884.41,
+   "target_2r": null,
+   "qty": 5,
+   "risk_inr": 993
   }
  ],
  "skipped": [],
  "actions": [],
  "watchlist": [
   {
-   "symbol": "CUPID",
-   "trigger": 470.1
-  },
-  {
-   "symbol": "ATHERENERG",
-   "trigger": 2035.0
-  },
-  {
-   "symbol": "LAURUSLABS",
-   "trigger": 2752.0
-  },
-  {
-   "symbol": "ACUTAAS",
-   "trigger": 4350.0
-  },
-  {
-   "symbol": "SONACOMS",
-   "trigger": 983.8
-  },
-  {
-   "symbol": "AETHER",
-   "trigger": 1974.7
+   "symbol": "CPPLUS",
+   "trigger": 4528.5
   },
   {
    "symbol": "WELSPUNLIV",
    "trigger": 291.9
   },
   {
-   "symbol": "MCX",
-   "trigger": 4146.9
+   "symbol": "LENSKART",
+   "trigger": 744.35
   },
   {
-   "symbol": "DIVISLAB",
-   "trigger": 12875.0
-  },
-  {
-   "symbol": "INOXINDIA",
-   "trigger": 2370.0
-  },
-  {
-   "symbol": "NAVINFLUOR",
-   "trigger": 11508.0
-  },
-  {
-   "symbol": "SHYAMMETL",
-   "trigger": 1390.2
+   "symbol": "MAHABANK",
+   "trigger": 107.16
   },
   {
    "symbol": "ANANDRATHI",
    "trigger": 2449.5
   },
   {
-   "symbol": "MAHABANK",
-   "trigger": 105.7
+   "symbol": "SHRIPISTON",
+   "trigger": 4749.2
   },
   {
-   "symbol": "AUROPHARMA",
-   "trigger": 1915.0
+   "symbol": "PVRINOX",
+   "trigger": 1714.4
   },
   {
    "symbol": "GROWW",
    "trigger": 241.09
   },
   {
-   "symbol": "VIJAYA",
-   "trigger": 1639.5
-  },
-  {
-   "symbol": "BOSCHLTD",
-   "trigger": 56900.0
-  },
-  {
    "symbol": "NYKAA",
    "trigger": 381.4
   },
   {
-   "symbol": "LALPATHLAB",
-   "trigger": 2045.9
+   "symbol": "KALYANKJIL",
+   "trigger": 710.95
   },
   {
-   "symbol": "GLENMARK",
-   "trigger": 3058.0
+   "symbol": "MOTHERSON",
+   "trigger": 172.93
   },
   {
-   "symbol": "PPLPHARMA",
-   "trigger": 257.88
+   "symbol": "FLUOROCHEM",
+   "trigger": 5667.6
   },
   {
-   "symbol": "MARICO",
-   "trigger": 943.0
+   "symbol": "MOTILALOFS",
+   "trigger": 1309.5
   },
   {
    "symbol": "ANGELONE",
-   "trigger": 393.5
+   "trigger": 406.0
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "trigger": 2045.9
   }
  ],
  "stops": {},
