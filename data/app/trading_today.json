@@ -1,115 +1,132 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "weak_market": false,
  "new": [
   {
-   "symbol": "SANSERA",
-   "sector": "Automobile and Auto Components",
-   "ref_close": 5413.1,
-   "stop": 5071.53,
+   "symbol": "RUBICON",
+   "sector": "Healthcare",
+   "ref_close": 2150.0,
+   "stop": 2011.06,
+   "target_2r": null,
+   "qty": 7,
+   "risk_inr": 973
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "sector": "Capital Goods",
+   "ref_close": 4956.5,
+   "stop": 4511.34,
    "target_2r": null,
    "qty": 2,
-   "risk_inr": 683
-  },
-  {
-   "symbol": "SONACOMS",
-   "sector": "Automobile and Auto Components",
-   "ref_close": 999.0,
-   "stop": 941.25,
-   "target_2r": null,
-   "qty": 17,
-   "risk_inr": 982
-  },
-  {
-   "symbol": "RKFORGE",
-   "sector": "Automobile and Auto Components",
-   "ref_close": 913.7,
-   "stop": 854.05,
-   "target_2r": null,
-   "qty": 16,
-   "risk_inr": 954
-  },
-  {
-   "symbol": "PPLPHARMA",
-   "sector": "Healthcare",
-   "ref_close": 272.76,
-   "stop": 255.45,
-   "target_2r": null,
-   "qty": 57,
-   "risk_inr": 987
-  },
-  {
-   "symbol": "GLENMARK",
-   "sector": "Healthcare",
-   "ref_close": 3083.1,
-   "stop": 2884.41,
-   "target_2r": null,
-   "qty": 5,
-   "risk_inr": 993
+   "risk_inr": 890
   }
  ],
  "skipped": [],
  "actions": [],
  "watchlist": [
   {
+   "symbol": "SANSERA",
+   "trigger": 5413.1
+  },
+  {
+   "symbol": "ATHERENERG",
+   "trigger": 2061.0
+  },
+  {
    "symbol": "CPPLUS",
    "trigger": 4528.5
+  },
+  {
+   "symbol": "ACUTAAS",
+   "trigger": 4350.0
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "trigger": 2826.5
+  },
+  {
+   "symbol": "SAILIFE",
+   "trigger": 2076.3
   },
   {
    "symbol": "WELSPUNLIV",
    "trigger": 291.9
   },
   {
+   "symbol": "SONACOMS",
+   "trigger": 999.0
+  },
+  {
+   "symbol": "HONASA",
+   "trigger": 554.7
+  },
+  {
    "symbol": "LENSKART",
    "trigger": 744.35
   },
   {
-   "symbol": "MAHABANK",
-   "trigger": 107.16
+   "symbol": "DIVISLAB",
+   "trigger": 12920.0
+  },
+  {
+   "symbol": "NAVINFLUOR",
+   "trigger": 11776.0
   },
   {
    "symbol": "ANANDRATHI",
    "trigger": 2449.5
   },
   {
-   "symbol": "SHRIPISTON",
-   "trigger": 4749.2
+   "symbol": "INOXINDIA",
+   "trigger": 2391.3
+  },
+  {
+   "symbol": "CRAFTSMAN",
+   "trigger": 13606.0
+  },
+  {
+   "symbol": "RKFORGE",
+   "trigger": 913.7
   },
   {
    "symbol": "PVRINOX",
    "trigger": 1714.4
   },
   {
-   "symbol": "GROWW",
-   "trigger": 241.09
-  },
-  {
-   "symbol": "NYKAA",
-   "trigger": 381.4
-  },
-  {
    "symbol": "KALYANKJIL",
    "trigger": 710.95
   },
   {
-   "symbol": "MOTHERSON",
-   "trigger": 172.93
+   "symbol": "GROWW",
+   "trigger": 241.09
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "trigger": 1917.1
   },
   {
    "symbol": "FLUOROCHEM",
    "trigger": 5667.6
   },
   {
-   "symbol": "MOTILALOFS",
-   "trigger": 1309.5
+   "symbol": "NYKAA",
+   "trigger": 381.4
   },
   {
-   "symbol": "ANGELONE",
-   "trigger": 406.0
+   "symbol": "MOTHERSON",
+   "trigger": 172.93
   },
   {
-   "symbol": "LALPATHLAB",
-   "trigger": 2045.9
+   "symbol": "PPLPHARMA",
+   "trigger": 272.76
+  },
+  {
+   "symbol": "URBANCO",
+   "trigger": 197.42
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "trigger": 58000.0
   }
  ],
  "stops": {},
