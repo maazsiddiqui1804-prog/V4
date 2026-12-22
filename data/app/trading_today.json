@@ -1,68 +1,54 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "weak_market": false,
  "new": [
   {
-   "symbol": "ATHERENERG",
-   "sector": "Automobile and Auto Components",
-   "ref_close": 2200.1,
-   "stop": 2057.77,
+   "symbol": "ACUTAAS",
+   "sector": "Healthcare",
+   "ref_close": 4356.1,
+   "stop": 4116.26,
    "target_2r": null,
-   "qty": 7,
-   "risk_inr": 996
-  },
-  {
-   "symbol": "HONASA",
-   "sector": "Fast Moving Consumer Goods",
-   "ref_close": 572.3,
-   "stop": 532.85,
-   "target_2r": null,
-   "qty": 25,
-   "risk_inr": 986
+   "qty": 4,
+   "risk_inr": 959
   },
   {
    "symbol": "AETHER",
    "sector": "Chemicals",
-   "ref_close": 2015.6,
-   "stop": 1871.19,
+   "ref_close": 2030.4,
+   "stop": 1882.34,
    "target_2r": null,
    "qty": 6,
-   "risk_inr": 866
+   "risk_inr": 888
   },
   {
-   "symbol": "ANANDRATHI",
-   "sector": "Financial Services",
-   "ref_close": 2540.0,
-   "stop": 2459.6,
+   "symbol": "ENGINERSIN",
+   "sector": "Construction",
+   "ref_close": 325.65,
+   "stop": 300.77,
    "target_2r": null,
-   "qty": 12,
-   "risk_inr": 965
+   "qty": 40,
+   "risk_inr": 995
   },
   {
-   "symbol": "GROWW",
-   "sector": "Financial Services",
-   "ref_close": 246.12,
-   "stop": 231.1,
+   "symbol": "AUROPHARMA",
+   "sector": "Healthcare",
+   "ref_close": 1939.2,
+   "stop": 1849.41,
    "target_2r": null,
-   "qty": 66,
-   "risk_inr": 991
+   "qty": 11,
+   "risk_inr": 988
   },
   {
-   "symbol": "GRAPHITE",
-   "sector": "Capital Goods",
-   "ref_close": 868.35,
-   "stop": 812.91,
+   "symbol": "BELRISE",
+   "sector": "Automobile and Auto Components",
+   "ref_close": 279.67,
+   "stop": 262.54,
    "target_2r": null,
-   "qty": 18,
-   "risk_inr": 998
+   "qty": 58,
+   "risk_inr": 994
   }
  ],
- "skipped": [
-  [
-   "URBANCO",
-   "6 positions open"
-  ]
- ],
+ "skipped": [],
  "actions": [],
  "watchlist": [
   {
@@ -70,12 +56,8 @@
    "trigger": 5413.1
   },
   {
-   "symbol": "CPPLUS",
-   "trigger": 4528.5
-  },
-  {
-   "symbol": "ACUTAAS",
-   "trigger": 4350.0
+   "symbol": "HONASA",
+   "trigger": 572.3
   },
   {
    "symbol": "SAILIFE",
@@ -94,32 +76,16 @@
    "trigger": 4146.9
   },
   {
-   "symbol": "WELSPUNLIV",
-   "trigger": 292.3
-  },
-  {
-   "symbol": "LENSKART",
-   "trigger": 744.35
+   "symbol": "BBOX",
+   "trigger": 1126.05
   },
   {
    "symbol": "DIVISLAB",
    "trigger": 12920.0
   },
   {
-   "symbol": "BBOX",
-   "trigger": 1126.05
-  },
-  {
-   "symbol": "EMCURE",
-   "trigger": 2361.7
-  },
-  {
-   "symbol": "PVRINOX",
-   "trigger": 1740.1
-  },
-  {
-   "symbol": "CRAFTSMAN",
-   "trigger": 13606.0
+   "symbol": "ANANDRATHI",
+   "trigger": 2540.0
   },
   {
    "symbol": "AEGISLOG",
@@ -134,28 +100,60 @@
    "trigger": 274.75
   },
   {
-   "symbol": "BSE",
-   "trigger": 4391.73
+   "symbol": "GROWW",
+   "trigger": 246.12
   },
   {
    "symbol": "RKFORGE",
    "trigger": 925.1
   },
   {
-   "symbol": "ANGELONE",
-   "trigger": 406.0
+   "symbol": "MOTILALOFS",
+   "trigger": 1316.7
+  },
+  {
+   "symbol": "NYKAA",
+   "trigger": 385.0
   },
   {
    "symbol": "FLUOROCHEM",
    "trigger": 5667.6
   },
   {
-   "symbol": "GLENMARK",
-   "trigger": 3291.0
+   "symbol": "BSE",
+   "trigger": 4391.73
+  },
+  {
+   "symbol": "PPLPHARMA",
+   "trigger": 273.77
+  },
+  {
+   "symbol": "URBANCO",
+   "trigger": 206.25
   },
   {
    "symbol": "ABB",
    "trigger": 7710.0
+  },
+  {
+   "symbol": "ANGELONE",
+   "trigger": 406.0
+  },
+  {
+   "symbol": "GLENMARK",
+   "trigger": 3291.0
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "trigger": 1339.3
+  },
+  {
+   "symbol": "MEDANTA",
+   "trigger": 1596.2
+  },
+  {
+   "symbol": "MINDACORP",
+   "trigger": 829.4
   }
  ],
  "stops": {},
