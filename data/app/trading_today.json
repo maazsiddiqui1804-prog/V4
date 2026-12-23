@@ -1,59 +1,41 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "weak_market": false,
  "new": [
   {
    "symbol": "ACUTAAS",
    "sector": "Healthcare",
-   "ref_close": 4356.1,
-   "stop": 4116.26,
+   "ref_close": 4443.5,
+   "stop": 4181.23,
    "target_2r": null,
-   "qty": 4,
-   "risk_inr": 959
+   "qty": 3,
+   "risk_inr": 787
   },
   {
-   "symbol": "AETHER",
-   "sector": "Chemicals",
-   "ref_close": 2030.4,
-   "stop": 1882.34,
+   "symbol": "LAURUSLABS",
+   "sector": "Healthcare",
+   "ref_close": 2860.0,
+   "stop": 2685.36,
    "target_2r": null,
-   "qty": 6,
-   "risk_inr": 888
+   "qty": 5,
+   "risk_inr": 873
   },
   {
    "symbol": "ENGINERSIN",
    "sector": "Construction",
-   "ref_close": 325.65,
-   "stop": 300.77,
+   "ref_close": 327.7,
+   "stop": 303.11,
    "target_2r": null,
    "qty": 40,
-   "risk_inr": 995
-  },
-  {
-   "symbol": "AUROPHARMA",
-   "sector": "Healthcare",
-   "ref_close": 1939.2,
-   "stop": 1849.41,
-   "target_2r": null,
-   "qty": 11,
-   "risk_inr": 988
-  },
-  {
-   "symbol": "BELRISE",
-   "sector": "Automobile and Auto Components",
-   "ref_close": 279.67,
-   "stop": 262.54,
-   "target_2r": null,
-   "qty": 58,
-   "risk_inr": 994
+   "risk_inr": 984
   }
  ],
  "skipped": [],
  "actions": [],
  "watchlist": [
   {
-   "symbol": "SANSERA",
-   "trigger": 5413.1
+   "symbol": "ATHERENERG",
+   "trigger": 2205.0
   },
   {
    "symbol": "HONASA",
@@ -64,24 +46,12 @@
    "trigger": 2157.0
   },
   {
-   "symbol": "SONACOMS",
-   "trigger": 1005.0
-  },
-  {
-   "symbol": "INOXINDIA",
-   "trigger": 2686.4
-  },
-  {
-   "symbol": "MCX",
-   "trigger": 4146.9
+   "symbol": "AETHER",
+   "trigger": 2030.4
   },
   {
    "symbol": "BBOX",
    "trigger": 1126.05
-  },
-  {
-   "symbol": "DIVISLAB",
-   "trigger": 12920.0
   },
   {
    "symbol": "ANANDRATHI",
@@ -92,32 +62,20 @@
    "trigger": 1489.1
   },
   {
-   "symbol": "BHEL",
-   "trigger": 464.0
-  },
-  {
    "symbol": "MEESHO",
    "trigger": 274.75
   },
   {
-   "symbol": "GROWW",
-   "trigger": 246.12
-  },
-  {
-   "symbol": "RKFORGE",
-   "trigger": 925.1
-  },
-  {
-   "symbol": "MOTILALOFS",
-   "trigger": 1316.7
+   "symbol": "BELRISE",
+   "trigger": 279.67
   },
   {
    "symbol": "NYKAA",
    "trigger": 385.0
   },
   {
-   "symbol": "FLUOROCHEM",
-   "trigger": 5667.6
+   "symbol": "MOTILALOFS",
+   "trigger": 1316.7
   },
   {
    "symbol": "BSE",
@@ -128,20 +86,16 @@
    "trigger": 273.77
   },
   {
-   "symbol": "URBANCO",
-   "trigger": 206.25
-  },
-  {
    "symbol": "ABB",
    "trigger": 7710.0
   },
   {
-   "symbol": "ANGELONE",
-   "trigger": 406.0
+   "symbol": "PTCIL",
+   "trigger": 27625.0
   },
   {
-   "symbol": "GLENMARK",
-   "trigger": 3291.0
+   "symbol": "APOLLOHOSP",
+   "trigger": 9628.0
   },
   {
    "symbol": "ZYDUSLIFE",
