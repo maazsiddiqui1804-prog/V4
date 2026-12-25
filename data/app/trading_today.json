@@ -1,42 +1,33 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "weak_market": false,
  "new": [
   {
-   "symbol": "ACUTAAS",
-   "sector": "Healthcare",
-   "ref_close": 4525.0,
-   "stop": 4260.23,
+   "symbol": "AETHER",
+   "sector": "Chemicals",
+   "ref_close": 2084.8,
+   "stop": 1936.84,
    "target_2r": null,
-   "qty": 3,
-   "risk_inr": 794
-  },
-  {
-   "symbol": "AEGISLOG",
-   "sector": "Oil Gas & Consumable Fuels",
-   "ref_close": 1574.1,
-   "stop": 1459.3,
-   "target_2r": null,
-   "qty": 8,
-   "risk_inr": 918
+   "qty": 6,
+   "risk_inr": 888
   },
   {
    "symbol": "BELRISE",
    "sector": "Automobile and Auto Components",
-   "ref_close": 284.75,
-   "stop": 264.55,
+   "ref_close": 294.64,
+   "stop": 272.25,
    "target_2r": null,
-   "qty": 49,
-   "risk_inr": 990
+   "qty": 44,
+   "risk_inr": 985
   },
   {
-   "symbol": "BOSCHLTD",
-   "sector": "Automobile and Auto Components",
-   "ref_close": 3270.0,
-   "stop": 3049.39,
+   "symbol": "ENGINERSIN",
+   "sector": "Construction",
+   "ref_close": 333.65,
+   "stop": 308.34,
    "target_2r": null,
-   "qty": 4,
-   "risk_inr": 882
+   "qty": 39,
+   "risk_inr": 987
   }
  ],
  "skipped": [],
@@ -51,24 +42,12 @@
    "trigger": 5413.1
   },
   {
-   "symbol": "RUBICON",
-   "trigger": 2191.0
+   "symbol": "HONASA",
+   "trigger": 576.35
   },
   {
-   "symbol": "CPPLUS",
-   "trigger": 4528.5
-  },
-  {
-   "symbol": "SONACOMS",
-   "trigger": 1005.0
-  },
-  {
-   "symbol": "AETHER",
-   "trigger": 2030.4
-  },
-  {
-   "symbol": "DIVISLAB",
-   "trigger": 12924.0
+   "symbol": "INOXINDIA",
+   "trigger": 2727.6
   },
   {
    "symbol": "CRAFTSMAN",
@@ -87,10 +66,6 @@
    "trigger": 2540.0
   },
   {
-   "symbol": "ENGINERSIN",
-   "trigger": 327.7
-  },
-  {
    "symbol": "AUROPHARMA",
    "trigger": 1962.1
   },
@@ -99,64 +74,60 @@
    "trigger": 246.12
   },
   {
-   "symbol": "MEESHO",
-   "trigger": 274.75
+   "symbol": "MOTILALOFS",
+   "trigger": 1316.7
   },
   {
    "symbol": "BHEL",
    "trigger": 464.0
   },
   {
-   "symbol": "MOTILALOFS",
-   "trigger": 1316.7
-  },
-  {
-   "symbol": "BSE",
-   "trigger": 4391.73
-  },
-  {
    "symbol": "NYKAA",
    "trigger": 385.0
-  },
-  {
-   "symbol": "FLUOROCHEM",
-   "trigger": 5667.6
-  },
-  {
-   "symbol": "PPLPHARMA",
-   "trigger": 273.77
-  },
-  {
-   "symbol": "ANTHEM",
-   "trigger": 1101.6
-  },
-  {
-   "symbol": "KALYANKJIL",
-   "trigger": 725.8
   },
   {
    "symbol": "GLENMARK",
    "trigger": 3330.8
   },
   {
+   "symbol": "PPLPHARMA",
+   "trigger": 273.77
+  },
+  {
    "symbol": "ABB",
    "trigger": 7710.0
-  },
-  {
-   "symbol": "APOLLOHOSP",
-   "trigger": 9628.0
-  },
-  {
-   "symbol": "MEDANTA",
-   "trigger": 1596.2
   },
   {
    "symbol": "ZYDUSLIFE",
    "trigger": 1339.3
   },
   {
-   "symbol": "PHOENIXLTD",
-   "trigger": 2331.6
+   "symbol": "FLUOROCHEM",
+   "trigger": 5667.6
+  },
+  {
+   "symbol": "MEDANTA",
+   "trigger": 1596.2
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "trigger": 725.8
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "trigger": 9628.0
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "trigger": 5264.0
+  },
+  {
+   "symbol": "ETERNAL",
+   "trigger": 412.35
+  },
+  {
+   "symbol": "NEULANDLAB",
+   "trigger": 23995.0
   }
  ],
  "stops": {},
