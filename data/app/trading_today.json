@@ -1,76 +1,8 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "weak_market": false,
- "new": [
-  {
-   "symbol": "SANSERA",
-   "sector": "Automobile and Auto Components",
-   "ref_close": 5511.5,
-   "stop": 5153.21,
-   "target_2r": null,
-   "qty": 2,
-   "risk_inr": 717
-  },
-  {
-   "symbol": "CPPLUS",
-   "sector": "Capital Goods",
-   "ref_close": 4720.5,
-   "stop": 4357.76,
-   "target_2r": null,
-   "qty": 2,
-   "risk_inr": 725
-  },
-  {
-   "symbol": "AETHER",
-   "sector": "Chemicals",
-   "ref_close": 2150.0,
-   "stop": 2001.91,
-   "target_2r": null,
-   "qty": 6,
-   "risk_inr": 889
-  },
-  {
-   "symbol": "DIVISLAB",
-   "sector": "Healthcare",
-   "ref_close": 13290.0,
-   "stop": 12692.29,
-   "target_2r": null,
-   "qty": 1,
-   "risk_inr": 598
-  },
-  {
-   "symbol": "SONACOMS",
-   "sector": "Automobile and Auto Components",
-   "ref_close": 1034.0,
-   "stop": 982.26,
-   "target_2r": null,
-   "qty": 19,
-   "risk_inr": 983
-  },
-  {
-   "symbol": "AEGISLOG",
-   "sector": "Oil Gas & Consumable Fuels",
-   "ref_close": 1618.6,
-   "stop": 1492.47,
-   "target_2r": null,
-   "qty": 7,
-   "risk_inr": 883
-  }
- ],
- "skipped": [
-  [
-   "CRAFTSMAN",
-   "6 positions open"
-  ],
-  [
-   "LENSKART",
-   "6 positions open"
-  ],
-  [
-   "GLENMARK",
-   "6 positions open"
-  ]
- ],
+ "new": [],
+ "skipped": [],
  "actions": [],
  "watchlist": [
   {
@@ -78,12 +10,36 @@
    "trigger": 2191.0
   },
   {
-   "symbol": "HONASA",
-   "trigger": 576.35
+   "symbol": "SANSERA",
+   "trigger": 5511.5
+  },
+  {
+   "symbol": "AETHER",
+   "trigger": 2150.0
   },
   {
    "symbol": "SAILIFE",
    "trigger": 2250.6
+  },
+  {
+   "symbol": "INOXINDIA",
+   "trigger": 2727.6
+  },
+  {
+   "symbol": "DIVISLAB",
+   "trigger": 13290.0
+  },
+  {
+   "symbol": "CRAFTSMAN",
+   "trigger": 14193.0
+  },
+  {
+   "symbol": "ANANDRATHI",
+   "trigger": 2540.0
+  },
+  {
+   "symbol": "RKFORGE",
+   "trigger": 925.1
   },
   {
    "symbol": "ENGINERSIN",
@@ -94,32 +50,36 @@
    "trigger": 1962.1
   },
   {
-   "symbol": "ANTHEM",
-   "trigger": 1101.6
+   "symbol": "URBANCO",
+   "trigger": 206.8
   },
   {
-   "symbol": "NYKAA",
-   "trigger": 385.0
+   "symbol": "ABB",
+   "trigger": 7710.0
   },
   {
-   "symbol": "SHRIPISTON",
-   "trigger": 4749.2
+   "symbol": "GLENMARK",
+   "trigger": 3412.5
+  },
+  {
+   "symbol": "ACE",
+   "trigger": 1380.9
+  },
+  {
+   "symbol": "PPLPHARMA",
+   "trigger": 273.77
+  },
+  {
+   "symbol": "GROWW",
+   "trigger": 253.88
   },
   {
    "symbol": "TORNTPHARM",
    "trigger": 5264.0
   },
   {
-   "symbol": "KALYANKJIL",
-   "trigger": 726.0
-  },
-  {
    "symbol": "FLUOROCHEM",
    "trigger": 5667.6
-  },
-  {
-   "symbol": "NEULANDLAB",
-   "trigger": 23995.0
   },
   {
    "symbol": "APOLLOHOSP",
